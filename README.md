@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0045-jump-game-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0048-rotate-image) |
 ## Hash Table
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0048-rotate-image) |
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
 ## Dynamic Programming
 |  |
@@ -82,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0046-permutations) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
