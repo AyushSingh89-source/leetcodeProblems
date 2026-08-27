@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -180,12 +182,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0130-surrounded-regions](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0133-clone-graph) |
+| [0199-binary-tree-right-side-view](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
 ## Union-Find
 |  |
 | ------- |
