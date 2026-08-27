@@ -30,7 +30,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
-| [0540-single-element-in-a-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0540-single-element-in-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -129,7 +128,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
-| [0540-single-element-in-a-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0540-single-element-in-a-sorted-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -174,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0662-maximum-width-of-binary-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -187,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0210-course-schedule-ii) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0310-minimum-height-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0310-minimum-height-trees) |
+| [0662-maximum-width-of-binary-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0662-maximum-width-of-binary-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0310-minimum-height-trees) |
+| [0662-maximum-width-of-binary-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 ## Union-Find
 |  |
 | ------- |
