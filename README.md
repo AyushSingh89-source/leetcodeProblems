@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0210-course-schedule-ii) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0310-minimum-height-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0310-minimum-height-trees) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0210-course-schedule-ii) |
+| [0310-minimum-height-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0310-minimum-height-trees) |
 ## Union-Find
 |  |
 | ------- |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0133-clone-graph) |
 | [0210-course-schedule-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0210-course-schedule-ii) |
+| [0310-minimum-height-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0310-minimum-height-trees) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0210-course-schedule-ii) |
+| [0310-minimum-height-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0310-minimum-height-trees) |
 ## Design
 |  |
 | ------- |
