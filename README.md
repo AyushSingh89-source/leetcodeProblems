@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0033-search-in-rotated-sorted-array) |
+| [0045-jump-game-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0045-jump-game-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0005-longest-palindromic-substring) |
+| [0045-jump-game-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0045-jump-game-ii) |
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
 ## Linked List
 |  |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0045-jump-game-ii) |
 ## Sorting
 |  |
 | ------- |
