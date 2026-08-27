@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0090-subsets-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0046-permutations) |
+| [0090-subsets-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0090-subsets-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -124,4 +126,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
