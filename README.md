@@ -12,10 +12,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0013-roman-to-integer) |
 ## Math
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0002-add-two-numbers) |
+| [0013-roman-to-integer](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0013-roman-to-integer) |
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
 ## Dynamic Programming
 |  |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0005-longest-palindromic-substring) |
+| [0013-roman-to-integer](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0013-roman-to-integer) |
 ## Manacher
 |  |
 | ------- |
