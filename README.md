@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0141-linked-list-cycle) |
+| [0151-reverse-words-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0151-reverse-words-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0072-edit-distance) |
+| [0151-reverse-words-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0151-reverse-words-in-a-string) |
 ## Manacher
 |  |
 | ------- |
