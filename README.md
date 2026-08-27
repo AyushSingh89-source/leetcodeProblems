@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0088-merge-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0088-merge-sorted-array) |
 ## String
 |  |
 | ------- |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0088-merge-sorted-array) |
 ## Stack
 |  |
 | ------- |
