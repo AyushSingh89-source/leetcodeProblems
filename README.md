@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0063-unique-paths-ii) |
+| [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
 ## Hash Table
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
 ## String
 |  |
 | ------- |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
 ## Stack
 |  |
 | ------- |
@@ -110,4 +113,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0062-unique-paths) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
