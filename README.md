@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0055-jump-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0005-longest-palindromic-substring) |
 | [0045-jump-game-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0055-jump-game) |
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
 ## Linked List
 |  |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0055-jump-game) |
 ## Sorting
 |  |
 | ------- |
