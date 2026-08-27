@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0169-majority-element) |
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0229-majority-element-ii) |
+| [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0151-reverse-words-in-a-string) |
+| [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 ## String
 |  |
 | ------- |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0033-search-in-rotated-sorted-array) |
+| [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -159,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0090-subsets-ii) |
+| [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 ## Tree
 |  |
 | ------- |
@@ -218,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0141-linked-list-cycle) |
+| [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 ## Counting
 |  |
 | ------- |
@@ -240,4 +245,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0232-implement-queue-using-stacks) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
