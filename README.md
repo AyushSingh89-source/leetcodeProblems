@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0130-surrounded-regions](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0130-surrounded-regions) |
 ## Hash Table
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0063-unique-paths-ii) |
+| [0130-surrounded-regions](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0130-surrounded-regions) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0098-validate-binary-search-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0130-surrounded-regions](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0130-surrounded-regions) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -163,4 +166,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0130-surrounded-regions](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0130-surrounded-regions) |
+## Union-Find
+|  |
+| ------- |
+| [0130-surrounded-regions](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0130-surrounded-regions) |
 <!---LeetCode Topics End-->
