@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0130-surrounded-regions) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Hash Table
 |  |
 | ------- |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0062-unique-paths) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
 ## Dynamic Programming
 |  |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0020-valid-parentheses) |
 | [0144-binary-tree-preorder-traversal](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Bracket Sequences
 |  |
 | ------- |
