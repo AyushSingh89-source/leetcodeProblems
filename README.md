@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
 | [0983-minimum-cost-for-tickets](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0983-minimum-cost-for-tickets) |
 ## Hash Table
 |  |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
 | [0983-minimum-cost-for-tickets](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0983-minimum-cost-for-tickets) |
 ## Linked List
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0310-minimum-height-trees) |
+| [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
 | [0662-maximum-width-of-binary-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 ## Union-Find
 |  |
@@ -262,4 +265,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
