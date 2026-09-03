@@ -1,5 +1,7 @@
 class Solution {
 public:
+// agr sum odd hai to false return karna hai and and even hai to sum ko 2 se divide krke uss target ko achieve krna h 
+// agr target achieve hota hai to we will return trues
     bool canPartition(vector<int>& nums) {
         int sum = 0;
         
