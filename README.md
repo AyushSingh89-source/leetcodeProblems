@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0416-partition-equal-subset-sum) |
 | [0983-minimum-cost-for-tickets](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0983-minimum-cost-for-tickets) |
 ## Hash Table
 |  |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0416-partition-equal-subset-sum) |
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
 | [0983-minimum-cost-for-tickets](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0983-minimum-cost-for-tickets) |
 ## Linked List
@@ -269,8 +271,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
