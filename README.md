@@ -76,12 +76,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0021-merge-two-sorted-lists) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0141-linked-list-cycle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0141-linked-list-cycle) |
 ## Recursion
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0050-powx-n) |
 ## Two Pointers
 |  |
