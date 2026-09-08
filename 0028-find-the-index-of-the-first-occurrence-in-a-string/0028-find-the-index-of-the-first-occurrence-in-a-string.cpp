@@ -1,21 +1,15 @@
 class Solution {
 public:
     int strStr(string haystack, string needle) {
-        int first = 0;
-        int second = 0; 
-        int next = 0;
-        while( second <= haystack.size()){
-            if(haystack[second] == needle[next]){
-                second++; next++;
-                if(next >= needle.size()){
-                    return first;
-                }
+        int n = haystack.size();
+        int m = needle.size();
+
+        for (int i = 0; i <= n - m; i++) {
+            int j = 0;
+            while (j < m && haystack[i + j] == needle[j]) {
+                j++;
             }
-            else{
-                first++;
-                second = first;
-                next = 0;
-            }
+            if (j == m) return i;
         }
         return -1;
     }
