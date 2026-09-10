@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0416-partition-equal-subset-sum) |
+| [0845-longest-mountain-in-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0845-longest-mountain-in-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0983-minimum-cost-for-tickets) |
 ## Hash Table
 |  |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0416-partition-equal-subset-sum) |
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
+| [0845-longest-mountain-in-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0845-longest-mountain-in-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0983-minimum-cost-for-tickets) |
 ## Linked List
 |  |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0151-reverse-words-in-a-string) |
 | [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
+| [0845-longest-mountain-in-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0845-longest-mountain-in-array) |
 ## String
 |  |
 | ------- |
@@ -311,4 +314,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Enumeration
+|  |
+| ------- |
+| [0845-longest-mountain-in-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0845-longest-mountain-in-array) |
 <!---LeetCode Topics End-->
