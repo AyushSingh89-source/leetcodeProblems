@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
 | [0845-longest-mountain-in-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0845-longest-mountain-in-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0983-minimum-cost-for-tickets) |
+| [1143-longest-common-subsequence](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1143-longest-common-subsequence) |
 ## Linked List
 |  |
 | ------- |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0072-edit-distance](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0151-reverse-words-in-a-string) |
+| [1143-longest-common-subsequence](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1143-longest-common-subsequence) |
 ## Manacher
 |  |
 | ------- |
@@ -318,4 +320,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0845-longest-mountain-in-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0845-longest-mountain-in-array) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
