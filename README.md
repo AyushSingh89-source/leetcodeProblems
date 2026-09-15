@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0695-max-area-of-island) |
 | [0845-longest-mountain-in-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0845-longest-mountain-in-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0983-minimum-cost-for-tickets) |
+| [0994-rotting-oranges](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0994-rotting-oranges) |
 ## Hash Table
 |  |
 | ------- |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0994-rotting-oranges) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
 | [0662-maximum-width-of-binary-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0994-rotting-oranges) |
 ## Union-Find
 |  |
 | ------- |
