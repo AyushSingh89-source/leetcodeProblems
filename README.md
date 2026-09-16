@@ -217,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0310-minimum-height-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0310-minimum-height-trees) |
 | [0662-maximum-width-of-binary-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0695-max-area-of-island) |
+| [0785-is-graph-bipartite](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0785-is-graph-bipartite) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
 | [0662-maximum-width-of-binary-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0695-max-area-of-island) |
+| [0785-is-graph-bipartite](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0994-rotting-oranges) |
 ## Union-Find
 |  |
@@ -257,12 +259,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0695-max-area-of-island) |
+| [0785-is-graph-bipartite](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0785-is-graph-bipartite) |
 ## Graph Theory
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0133-clone-graph) |
 | [0210-course-schedule-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0310-minimum-height-trees) |
+| [0785-is-graph-bipartite](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0785-is-graph-bipartite) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -332,4 +336,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1143-longest-common-subsequence) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
