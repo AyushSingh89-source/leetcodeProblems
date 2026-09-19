@@ -30,8 +30,10 @@ public:
                 if(inorder[next] == 0) q.push(next);
             }
         }
-        if(order.size() == numCourses) return order;
-        return {};
+        // if(order.size() == numCourses) return order;
+        // return {};
+
+        return order.size() == numCourses ? order : vector<int>();
 
     }
 };
