@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0062-unique-paths) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0043-multiply-strings](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0043-multiply-strings) |
 | [0072-edit-distance](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0151-reverse-words-in-a-string) |
 | [1143-longest-common-subsequence](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1143-longest-common-subsequence) |
@@ -356,4 +358,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0207-course-schedule) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
