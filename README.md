@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0316-remove-duplicate-letters) |
 | [1143-longest-common-subsequence](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1143-longest-common-subsequence) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Manacher
 |  |
 | ------- |
@@ -159,11 +160,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0232-implement-queue-using-stacks](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0232-implement-queue-using-stacks) |
 | [0316-remove-duplicate-letters](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0316-remove-duplicate-letters) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0022-generate-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Binary Search
 |  |
 | ------- |
