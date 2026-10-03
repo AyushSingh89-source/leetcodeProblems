@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0055-jump-game) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0032-longest-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0043-multiply-strings) |
 | [0072-edit-distance](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0151-reverse-words-in-a-string) |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0032-longest-valid-parentheses) |
 | [0144-binary-tree-preorder-traversal](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0232-implement-queue-using-stacks](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0232-implement-queue-using-stacks) |
@@ -170,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0032-longest-valid-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
