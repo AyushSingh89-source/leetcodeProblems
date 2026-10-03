@@ -8,11 +8,13 @@ public:
         for (int i = 0; i < s.size(); i++) {
             if (s[i] == '(') {
                 st.push(i);
-            } else {
+            } 
+            else {
                 st.pop();
                 if (st.empty()) {
                     st.push(i);
-                } else {
+                } 
+                else {
                     best = max(best, i - st.top());
                 }
             }
