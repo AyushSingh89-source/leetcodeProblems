@@ -13,6 +13,6 @@ public:
             }
         }
 
-        return -1; // majority always exists so won't reach here
+        return -1;
     }
 };
