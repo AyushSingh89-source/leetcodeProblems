@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0994-rotting-oranges) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Hash Table
 |  |
 | ------- |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Sorting
 |  |
 | ------- |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0179-largest-number) |
 | [0229-majority-element-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0229-majority-element-ii) |
+| [3727-maximum-alternating-sum-of-squares](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Stack
 |  |
 | ------- |
