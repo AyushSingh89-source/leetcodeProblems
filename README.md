@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0994-rotting-oranges) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Hash Table
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0229-majority-element-ii) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Math
 |  |
 | ------- |
@@ -410,4 +412,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0316-remove-duplicate-letters) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Segment Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 <!---LeetCode Topics End-->
