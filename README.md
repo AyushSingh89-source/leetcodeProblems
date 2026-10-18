@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0845-longest-mountain-in-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0845-longest-mountain-in-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0983-minimum-cost-for-tickets) |
 | [0994-rotting-oranges](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0994-rotting-oranges) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0845-longest-mountain-in-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0845-longest-mountain-in-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0983-minimum-cost-for-tickets) |
 | [1143-longest-common-subsequence](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1143-longest-common-subsequence) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Linked List
 |  |
@@ -230,10 +233,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0169-majority-element) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Combinatorics
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0062-unique-paths) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Quicksort
 |  |
 | ------- |
@@ -261,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -286,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -298,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -321,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0785-is-graph-bipartite) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Graph Theory
 |  |
 | ------- |
@@ -431,4 +440,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+## Memoization
+|  |
+| ------- |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Fermat's Little Theorem
+|  |
+| ------- |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 <!---LeetCode Topics End-->
