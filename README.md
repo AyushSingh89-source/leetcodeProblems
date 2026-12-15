@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0063-unique-paths-ii) |
+| [0066-plus-one](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0090-subsets-ii) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0067-add-binary) |
 | [0096-unique-binary-search-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
