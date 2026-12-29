@@ -492,4 +492,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0324-wiggle-sort-ii) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
