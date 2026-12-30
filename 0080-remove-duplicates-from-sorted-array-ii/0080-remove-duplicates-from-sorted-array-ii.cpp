@@ -1,12 +1,14 @@
 class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
-        for(int i=2; i<nums.size(); i++){
-            if(nums[i] == nums[i-2]){
-                nums.erase(nums.begin() + i);
-                i--;
+        int k =2;
+
+        for(int i=2;i<nums.size(); i++){
+            if(nums[i] != nums[k-2]){
+                nums[k] = nums[i];
+                k++;
             }
         }
-        return nums.size();
+        return min(k, (int)nums.size());
     }
 };
