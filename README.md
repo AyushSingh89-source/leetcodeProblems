@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0179-largest-number) |
+| [0189-rotate-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0067-add-binary) |
 | [0096-unique-binary-search-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0189-rotate-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0189-rotate-array) |
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Dynamic Programming
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0151-reverse-words-in-a-string) |
+| [0189-rotate-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 | [0845-longest-mountain-in-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0845-longest-mountain-in-array) |
 ## String
