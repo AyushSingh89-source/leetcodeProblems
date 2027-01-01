@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0043-multiply-strings) |
+| [0058-length-of-last-word](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0072-edit-distance) |
 | [0151-reverse-words-in-a-string](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0151-reverse-words-in-a-string) |
