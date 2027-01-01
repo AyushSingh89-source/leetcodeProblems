@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0229-majority-element-ii) |
+| [0274-h-index](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0274-h-index) |
 | [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
 | [0324-wiggle-sort-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0324-wiggle-sort-ii) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0179-largest-number) |
 | [0229-majority-element-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0229-majority-element-ii) |
+| [0274-h-index](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0274-h-index) |
 | [0324-wiggle-sort-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0324-wiggle-sort-ii) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -507,4 +509,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1757-recyclable-and-low-fat-products) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
