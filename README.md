@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0322-coin-change) |
 | [0324-wiggle-sort-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0324-wiggle-sort-ii) |
+| [0380-insert-delete-getrandom-o1](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0399-evaluate-division](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0399-evaluate-division) |
 | [0416-partition-equal-subset-sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0416-partition-equal-subset-sum) |
 | [0695-max-area-of-island](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0695-max-area-of-island) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0229-majority-element-ii) |
+| [0380-insert-delete-getrandom-o1](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0189-rotate-array) |
+| [0380-insert-delete-getrandom-o1](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0650-2-keys-keyboard](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0650-2-keys-keyboard) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Dynamic Programming
@@ -399,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0232-implement-queue-using-stacks) |
+| [0380-insert-delete-getrandom-o1](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 ## Queue
 |  |
 | ------- |
@@ -513,4 +517,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0274-h-index) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/AyushSingh89-source/leetcodeProblems/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
